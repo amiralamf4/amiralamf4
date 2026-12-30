@@ -1,10 +1,15 @@
 ## Hi there 👋
 
-- 🔭 I’m currently pushing Computer application(BCA).
-- 🌱 I’m currently learning React and MySql.
-- 💬 Ask me about regarding my skills.
-- 📫 How to reach me: Inst/salaar_sikandar_18
-- ⚡ Fun fact: coding like a gf. It made you mad but you can't avoid it.😂
+- 👨‍💻 Full Stack Developer | BCA Graduate (2025)
+
+- 💻 Building web and mobile applications with React.js, Next.js, React Native, and Node.js.
+- ⚙️ Working with Express.js, MongoDB, MySQL, and Redis.
+- 🤖 Exploring Generative AI, MCP (Model Context Protocol), and AI integrations.
+- 🚀 Experienced in developing REST APIs, authentication systems, and reusable UI components.
+- 🌱 Currently building Afaq – a virtual workplace platform.
+- 🔭 Interested in software engineering, scalable applications, and emerging technologies.
+<!-- - 📫 Portfolio: https://alam.vercel.app -->
+<!-- - 💼 GitHub: https://github.com/amiralamf4 -->
 - ---
 [![](https://visitcount.itsvg.in/api?id=amiralamf4&icon=10&color=9)](https://visitcount.itsvg.in)
 ### ✍️ Random Dev Quote
